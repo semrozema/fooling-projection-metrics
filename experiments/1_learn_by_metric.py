@@ -79,6 +79,7 @@ def calculate_all_metrics(X, X_proj, k: int, y=None, metric_calculator=None):
         return metric_vals
 
 
+#test
 def read_or_generate_projection(X: np.ndarray, dataset_name: str, proj_name: str, y=None):
     X_proj = neural_qmetrics.common.data.load_projection(dataset_name, proj_name)
     if X_proj is not None:
